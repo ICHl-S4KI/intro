@@ -3,7 +3,7 @@
 
 2. if u start being an ass to me/js genuinely trying to piss me off (FOR NO REASON!!!!) then i will be 10x more of an ass to u. like i will absolutely start flaming u. like honey who do u think u are
 
-3. i am VERY petty and i hold grudges. severely wrong me in any way then don't expect me to forgive you. the only time i will give you a second chance is if i think you're worthy of one. but realistically that's probably never going to happen
+3. i am VERY petty and i hold grudges. if u severely wrong me in any way then don't expect me to forgive you. the only time i will give you a second chance is if i think you're worthy of one. but realistically that's probably never going to happen
 
 4. im lowk kinda awkward and most times idk what 2 say. but don't mistake my silence for not wanting to talk ok i promise u i really do wanna talk i just can't think of a good topic 😭😭😭😭
 
