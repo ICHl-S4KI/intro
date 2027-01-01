@@ -1,5 +1,5 @@
 1. i feel very strongly about my opinions and i'll probably be pretty offended if u try to debate me about a topic that i have a strong opinion about. (bonus points if ur argument is jst stupid af and i'd probably laugh at u for it 💀)
-^ this is only if like. you're genuinely COMMITTED to proving me wrong. in which most times u won't LMAOOOOOO
+^ this is only if like. you're GENUINELY COMMITTED to proving me wrong. in which most times u won't LMAOOOOOO
 
 2. if u start being an ass to me/js genuinely trying to piss me off (FOR NO REASON!!!!) then i will be 10x more of an ass to u. like i will absolutely start flaming u. like honey who do u think u are
 
